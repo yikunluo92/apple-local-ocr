@@ -1,5 +1,7 @@
 # Apple Local OCR
 
+[简体中文](README.md) | [English](README.en.md)
+
 使用 macOS 自带的 Apple Vision 在本机识别图片、截图和扫描 PDF。无需 API Key，脚本不上传输入文件，也不调用云端 OCR 服务。
 
 它既可以作为 Codex Skill 安装，也可以直接作为 Swift 命令行工具运行。
