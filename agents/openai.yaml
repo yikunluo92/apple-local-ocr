@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apple 本地 OCR"
+  short_description: "使用 macOS Vision 在本机识别图片和扫描 PDF 文字"
+  default_prompt: "使用 $apple-local-ocr 在本机识别这些图片或 PDF 中的文字。"
